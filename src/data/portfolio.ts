@@ -17,6 +17,7 @@ export interface Profile {
   readonly name: string;
   readonly wordmark: string;
   readonly initials: string;
+  readonly profileImageUrl: string;
   readonly title: string;
   readonly location: string;
   readonly email: string;
@@ -36,6 +37,7 @@ export const profile: Profile = {
   name: "Akshay Sudam Pawar",
   wordmark: "AKSHAY PAWAR",
   initials: "AP",
+  profileImageUrl: "/profile.jpeg",
   title: "Python Developer | AI & Machine Learning Enthusiast",
   location: "Maharashtra, India",
   email: "akshayasp880@gmail.com",

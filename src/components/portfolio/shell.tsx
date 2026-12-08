@@ -219,14 +219,21 @@ export function Hero(): ReactElement {
               </span>
             </div>
           </div>
-          <div className="hero-art entrance-art" aria-label="AP profile monogram">
+          <div
+            className="hero-art entrance-art"
+            aria-label="Akshay Pawar portrait and profile details"
+          >
             <div className="orbit orbit-outer">
               <span className="orbit-cross" />
             </div>
             <div className="orbit orbit-middle" />
             <div className="orbit orbit-inner" />
             <div className="monogram-core">
-              <span className="monogram-letters">{profile.initials}</span>
+              <img
+                className="hero-portrait"
+                src={profile.profileImageUrl}
+                alt={`${profile.name} portrait`}
+              />
             </div>
             <div className="float-label float-python">
               <Code2 />

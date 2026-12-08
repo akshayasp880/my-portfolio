@@ -89,7 +89,9 @@ export function About(): ReactElement {
           </div>
           <aside className="profile-card" aria-label="Profile at a glance">
             <div className="profile-top">
-              <span className="small-monogram">{profile.initials}</span>
+              <span className="small-monogram">
+                <img className="profile-thumbnail" src={profile.profileImageUrl} alt="" />
+              </span>
               <div>
                 <h3>{profile.name}</h3>
                 <p>Python · AI · Computer Science</p>
